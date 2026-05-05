@@ -1,0 +1,6 @@
+Options -Indexes
+RewriteEngine On
+
+RewriteRule ^public/ - [L]
+RewriteRule \.(css|js|png|jpg|jpeg|gif|ico|svg|woff|woff2|ttf|eot|mp4|pdf|map)$ - [L,NC]
+RewriteRule ^ public/index.php [L]
